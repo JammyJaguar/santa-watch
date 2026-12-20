@@ -1,0 +1,17 @@
+{
+  "name": "Santa Watch",
+  "short_name": "Santa Watch",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080e30",
+  "theme_color": "#080e30",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
